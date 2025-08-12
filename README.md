@@ -9,33 +9,33 @@ Este repositório organiza uma trilha de estudos completa para **Data Science**,
 ### 1. Fundamentos de Data Science & Python
 
 - [Ciência de Dados – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](https://github.com/MarioFurtuoso/Alura_Techguide_Ciencia_de_Dados_Fundamentos): Em Andamento
-- [Python para Ciência de Dados](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Jupyter & Colab Notebooks](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [R para Ciência de Dados (Opcional)](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Feature Engineering](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Extração e Tratamento de Dados](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Python para Ciência de Dados](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Jupyter & Colab Notebooks](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [R para Ciência de Dados (Opcional)](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Feature Engineering](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Extração e Tratamento de Dados](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 2. Estatística e Testes
 
-- [Estatística e Matemática – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Testes Estatísticos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Estatística e Matemática – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Testes Estatísticos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 3. SQL e Coleta de Dados
 
-- [SQL – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Web Scraping](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [SQL – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Web Scraping](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 4. Visualização e Storytelling
 
-- [Storytelling com Dados](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Excel](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Storytelling com Dados](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Excel](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 5. Machine Learning Clássico
 
-- [Machine Learning – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Machine Learning – Aprendizado Não Supervisionado](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Machine Learning – Avaliação de Modelos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Regressão Linear e Logística](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Machine Learning – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Machine Learning – Aprendizado Não Supervisionado](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Machine Learning – Avaliação de Modelos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Regressão Linear e Logística](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 6. Projeto Prático 1 - A Defenir
 
@@ -43,28 +43,28 @@ Integração dos conteúdos anteriores para construir um projeto real (ex: previ
 
 ### 7. Engenharia de Dados e ETL
 
-- [Engenharia de Dados – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Big Data – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Cloud – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Engenharia de Dados – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Big Data – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Cloud – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 8. Habilidades Transversais (Perfil T-Shaped)
 
-- [Git e GitHub – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Linux – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Gestão de Processos de Negócios](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Habilidades de Comunicação](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Inglês Técnico](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Governança de Dados](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Business Intelligence (BI) – Fundamentos](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Git e GitHub – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Linux – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Gestão de Processos de Negócios](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Habilidades de Comunicação](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Inglês Técnico](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Governança de Dados](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Business Intelligence (BI) – Fundamentos](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 9. Deep Learning e Assuntos Avançados
 
-- [Deep Learning](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Visão Computacional](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Processamento de Linguagem Natural (NLP)](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Previsão de Séries Temporais](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [Aprendizado por Reforço](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
-- [MLOps](https://techguide.sh/pt-BR/path/data-science/) - [Repositório](.): Em Andamento
+- [Deep Learning](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Visão Computacional](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Processamento de Linguagem Natural (NLP)](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Previsão de Séries Temporais](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [Aprendizado por Reforço](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
+- [MLOps](https://techguide.sh/pt-BR/path/data-science/): Em Andamento
 
 ### 10. Projeto Prático 2 - A Definir
 
